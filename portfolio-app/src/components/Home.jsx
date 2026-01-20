@@ -1,5 +1,5 @@
 import React from "react";
-import bannerImage from "../assets/banner-01.webp.png"; // ✅ make sure this path is correct
+import bannerImage from "../assets/profile.png"; // ✅ make sure this path is correct
 
 const Home = () => {
   return (
