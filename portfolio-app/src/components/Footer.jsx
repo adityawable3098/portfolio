@@ -4,7 +4,7 @@ import React from "react";
 export default function Footer() {
   return (
     <footer className="text-center text-muted py-4">
-      <h3 className="text-white pt-4" data-aos="fade-up">Portfolio</h3>
+      <h3 className="text-dark pt-4" data-aos="fade-up">Portfolio</h3>
 
       {/* Navigation links */}
       <div className="link-group mt-5" data-aos="fade-up">

@@ -8,7 +8,7 @@ body{
 /* styling menu icon */
 .nav-menu{
     border: none;
-    background-color: #ffffff;
+    background-color: #fbfbfd;
     font-size: 1.5rem;
     color: #e69509;
 }
@@ -57,7 +57,7 @@ body{
     line-height: 4rem;
 }
 .c-orange{
-    color: #6f34fe;
+    color: #7f50ec;
     font-weight: 700;
     font-size: 4rem;
 }
@@ -67,7 +67,7 @@ body{
     font-size: 1.2rem;
 }
 .h-btn:hover{
-    background: #6f34fe;
+    background: #7a45f4;
     color: #fff;
     transform: translateY(-10px);
     transition-duration: 0.6s;
@@ -148,7 +148,7 @@ body{
 
 /* skill section starts */
 .skill{
-    background-color: rgb(234, 234, 249);
+    background-color:  #e6eef8;
 }
 .progress-card{
     padding: 12% 10% 10% 15%;
@@ -233,17 +233,17 @@ body{
 /* cards */
 .post .card{
     border: none;
-    box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+    box-shadow: 0 8px 30px  #e6eef8;
     transition: transform 0.45s ease, box-shadow 0.45s ease;
 }
 .post .card:hover{
     transform: translateY(-10px);
-    box-shadow: 0 18px 40px rgba(0,0,0,0.12);
+    box-shadow: 0 18px 40px  #e6eef8;
 }
 
 /* contact section starts */
 .contact{
-    background-color: #f3f3f3;
+    background-color: #e6eef8;
 }
 .contact-details i{
     font-size: 1.5rem;
@@ -264,7 +264,7 @@ body{
 
 /* footer section starts */
 footer{
-    background-color: #211e39;
+    background-color: #f9f9fb;
 }
 
 footer .link-group a{
@@ -285,7 +285,7 @@ footer .link-group a:hover{
   border: none;
   margin-right: 1rem;
   font-size: 1.5rem;
-  background-color: #fff;
+  background-color: #e6eef8;
   padding: 14px 15px 10px 15px;
   border-radius: 50%;
   transition: 0.3s ease-in-out;

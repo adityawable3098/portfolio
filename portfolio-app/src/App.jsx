@@ -11,6 +11,10 @@ import { initMain } from "./main";
 
 import Navbar from "./components/Navbar.jsx";
 import Home from "./components/Home.jsx";
+import SchoolSection from "./components/SchoolSection.jsx";
+import HigherSecondary from "./components/HigherSecondary.jsx";
+import EngineeringSection from "./components/EngineeringSection.jsx";
+import TrainingSection from "./components/TrainingSection.jsx";
 import Service from "./components/Service.jsx";
 import About from "./components/About.jsx";
 import Projects from "./components/Projects.jsx";
@@ -35,6 +39,10 @@ function App() {
     <>
       <Navbar />
       <Home />
+      <SchoolSection />
+      <HigherSecondary />
+      <EngineeringSection />
+      <TrainingSection />
       <Service />
       <About />
       <Projects />

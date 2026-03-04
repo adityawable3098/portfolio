@@ -1,0 +1,31 @@
+.school-section{
+  padding:60px 0;
+  
+}
+.school-bg{
+   padding:60px 0;
+    background-color:  #e6eef8;
+}
+.school-container{
+  width:80%;
+  margin:auto;
+  display:flex;
+  gap:40px;
+  align-items:center;
+}
+
+.school-image img{
+  width:400px;
+  border-radius:15px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.school-info{
+  flex:1;
+  font-size:16px;
+  line-height:1.7;
+}
+
+.school-info h2{
+  margin-bottom:20px;
+}

@@ -18,7 +18,7 @@ const Home = () => {
           <p className="text-muted">
             I'm a Computer Engineer passionate about Web Development, Database
             Management, and Software Solutions. Skilled in HTML, CSS,
-            JavaScript, and MySQL.
+            JavaScript, Bootstrap, React JS, SpringBoot, Microservices and Mysql .
           </p>
 
           {/* Buttons */}
@@ -46,6 +46,7 @@ const Home = () => {
         </div>
       </div>
     </section>
+    
   );
 };
 
